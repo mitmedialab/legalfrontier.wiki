@@ -141,3 +141,10 @@ This method can be applied to resolve conflicts, fill gaps and otherwise smooth 
 
 By applying some rounds or some cohorts during a given round to focus on internal processes this method can be used to strengthen, hasten, heal and hone itself at multiple scales and in multiple ways for the purpose of enhancing it's own fitness over time.  High degrees of quality and reliability can result from running many  simultaneous experiments and attempting many different approaches and providing many different people and teams the opportunity to compete and win in an open, transparent and measurable process.  By ensuring many creative ideas or built options exist at the end of each round provides a basis for selecting only the most fit for purpose and thereby enables a capability to deliberately adapt an approach or even an apparently entrenched line of business or process flow at depths, breadths and speed currently impossible for virtually amy organization of any size.  
 
+## Domains
+
+The following domains could be used for a rapid prototype:
+
+* togetherwemake.us
+* epluribus.co
+* togetherweb.org 
